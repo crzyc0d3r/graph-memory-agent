@@ -1,9 +1,8 @@
-# graph-memory-agent
+# A chat agent with temporal graph memory
 
-A terminal chat agent with **human-like memory**: a temporal knowledge graph
-plus hybrid (lexical + graph) retrieval, implemented in pure Python with zero
-dependencies. It's the memory architecture behind real-time avatar assistants,
-shrunk to something you can read, run, and extend offline.
+A terminal chat agent stores facts in a temporal knowledge graph and
+retrieves them using both text matches and graph links. The demo runs
+offline with the Python standard library.
 
 ## What it does and why
 
@@ -48,22 +47,7 @@ this repo is the readable core of the memory layer.
 
 ## Architecture
 
-```mermaid
-flowchart TD
-    U[User message] --> A[MemoryAgent.respond]
-    A --> W[Write path: observe]
-    W --> E[Episode store + BM25 index]
-    W --> X[Fact extractor<br/>regex, LLM stand-in]
-    X -->|triples| G[Temporal knowledge graph<br/>valid_from / invalid_at,<br/>supersession not deletion]
-    A --> R[Read path]
-    R --> QM[Question matchers<br/>current fact + history]
-    R --> H[Hybrid retrieval<br/>BM25 hits + one-hop<br/>graph expansion]
-    G --> QM
-    G --> H
-    E --> H
-    QM --> OUT[Answer]
-    H --> OUT
-```
+![A chat agent with temporal graph memory workflow from User message to Answer](docs/architecture.svg)
 
 ## Run it
 

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="753" height="978" viewBox="0 0 753 978" role="img" aria-labelledby="title description">
+  <title id="title">A chat agent with temporal graph memory workflow from User message to Answer</title>
+  <desc id="description">User message → MemoryAgent.respond. MemoryAgent.respond → Write path: observe. Write path: observe → Episode store + BM25 index. Write path: observe → Fact extractor regex, LLM stand-in. Fact extractor regex, LLM stand-in → Temporal knowledge graph valid_from / invalid_at, supersession not deletion (triples). MemoryAgent.respond → Read path. Read path → Question matchers current fact + history. Read path → Hybrid retrieval BM25 hits + one-hop graph expansion. Temporal knowledge graph valid_from / invalid_at, supersession not deletion → Question matchers current fact + history. Temporal knowledge graph valid_from / invalid_at, supersession not deletion → Hybrid retrieval BM25 hits + one-hop graph expansion. Episode store + BM25 index → Hybrid retrieval BM25 hits + one-hop graph expansion. Question matchers current fact + history → Answer. Hybrid retrieval BM25 hits + one-hop graph expansion → Answer.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="i-chip" class="glyph"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 17h14v14H17ZM17 3v6m14-6v6m-14 30v6m14-6v6M3 17h6m-6 14h6m30-14h6m-6 14h6"/></g>
+    <g id="i-db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
+    <g id="i-doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+    <g id="i-graph" class="glyph"><path d="m12 13 13 11-14 12m14-12 11-15M25 24l12 11"/><circle cx="10" cy="11" r="6"/><circle cx="25" cy="24" r="6"/><circle cx="38" cy="8" r="5"/><circle cx="9" cy="38" r="5"/><circle cx="39" cy="37" r="6"/></g>
+    <g id="i-pen" class="glyph"><path d="M6 42l3-13L35 3l10 10-26 26-13 3ZM28 10l10 10M9 29l10 10M26 43h17"/></g>
+    <g id="i-search" class="glyph"><circle cx="20" cy="20" r="15"/><path d="M31 31l13 13M13 21l4 4 10-11"/></g>
+  </defs>
+  <rect x="1" y="1" width="751" height="976" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M441,68.29 C441,78.43 441,89.78 441,100.66" class="edge-bg"/><path d="M441,68.29 C441,78.43 441,89.78 441,100.66" class="edge"/><polygon class="arrow" points="444.6,100.32 441,110.62 437.39,100.32"/></g>
+    <g class="gray"><path d="M402.99,183.29 C389.73,194.91 374.65,208.11 360.64,220.39" class="edge-bg"/><path d="M402.99,183.29 C389.73,194.91 374.65,208.11 360.64,220.39" class="edge"/><polygon class="arrow" points="363.26,222.88 353.14,226.95 358.51,217.46"/></g>
+    <g class="gray"><path d="M232.18,298.33 C211.12,310.38 190.09,325.85 175,344.99 155.89,369.23 145.66,402.29 140.2,429.74" class="edge-bg"/><path d="M232.18,298.33 C211.12,310.38 190.09,325.85 175,344.99 155.89,369.23 145.66,402.29 140.2,429.74" class="edge"/><polygon class="arrow" points="143.8,430.12 138.45,439.63 136.7,428.86"/></g>
+    <g class="gray"><path d="M312,298.21 C312,308.26 312,319.54 312,330.5" class="edge-bg"/><path d="M312,298.21 C312,308.26 312,319.54 312,330.5" class="edge"/><polygon class="arrow" points="315.6,330.34 312,340.64 308.39,330.34"/></g>
+    <g class="gray"><path d="M312,421.14 C312,450.55 312,492.57 312,528.81" class="edge-bg"/><path d="M312,421.14 C312,450.55 312,492.57 312,528.81" class="edge"/><polygon class="arrow" points="315.6,528.66 312,538.96 308.39,528.66"/></g>
+    <g class="gray"><path d="M450.56,183.3 C473.4,262.91 531.21,464.36 557.55,556.14" class="edge-bg"/><path d="M450.56,183.3 C473.4,262.91 531.21,464.36 557.55,556.14" class="edge"/><polygon class="arrow" points="560.96,554.96 560.34,565.85 554.03,556.95"/></g>
+    <g class="gray"><path d="M571,638.35 C571,658.97 571,685.85 571,709.15" class="edge-bg"/><path d="M571,638.35 C571,658.97 571,685.85 571,709.15" class="edge"/><polygon class="arrow" points="574.6,708.86 571,719.16 567.39,708.86"/></g>
+    <g class="gray"><path d="M519.74,638.31 C505.42,647.26 489.75,656.74 475,664.99 450.68,678.6 424.17,692.41 398.82,705.15" class="edge-bg"/><path d="M519.74,638.31 C505.42,647.26 489.75,656.74 475,664.99 450.68,678.6 424.17,692.41 398.82,705.15" class="edge"/><polygon class="arrow" points="400.44,708.37 389.61,709.75 397.22,701.92"/></g>
+    <g class="gray"><path d="M412.51,665.34 C440.49,682.14 470.39,700.09 496.58,715.81" class="edge-bg"/><path d="M412.51,665.34 C440.49,682.14 470.39,700.09 496.58,715.81" class="edge"/><polygon class="arrow" points="498.38,712.69 505.35,721.08 494.67,718.87"/></g>
+    <g class="gray"><path d="M300.79,665.11 C298.79,675.81 296.71,686.98 294.7,697.74" class="edge-bg"/><path d="M300.79,665.11 C298.79,675.81 296.71,686.98 294.7,697.74" class="edge"/><polygon class="arrow" points="298.27,698.26 292.84,707.73 291.18,696.94"/></g>
+    <g class="gray"><path d="M128.35,520.17 C124.36,558.94 123.54,620.21 149,664.99 157.05,679.16 168.17,691.75 180.58,702.77" class="edge-bg"/><path d="M128.35,520.17 C124.36,558.94 123.54,620.21 149,664.99 157.05,679.16 168.17,691.75 180.58,702.77" class="edge"/><polygon class="arrow" points="182.63,699.78 188.25,709.14 178.02,705.33"/></g>
+    <g class="gray"><path d="M529.06,799.66 C511.8,814.95 491.71,832.76 473.88,848.56" class="edge-bg"/><path d="M529.06,799.66 C511.8,814.95 491.71,832.76 473.88,848.56" class="edge"/><polygon class="arrow" points="476.44,851.1 466.34,855.24 471.66,845.71"/></g>
+    <g class="gray"><path d="M337.47,811.44 C351.05,823.64 365.49,836.62 378.69,848.48" class="edge-bg"/><path d="M337.47,811.44 C351.05,823.64 365.49,836.62 378.69,848.48" class="edge"/><polygon class="arrow" points="380.79,845.52 386.04,855.09 375.97,850.89"/></g>
+    <g class="ink"><rect class="node" x="343" y="0" width="196" height="68" rx="14"/><circle class="well" cx="374" cy="34" r="20"/><use xlink:href="#i-doc" transform="translate(360.8,20.8) scale(.55)"/><text x="462" y="40" class="main">User message</text></g>
+    <g class="green"><rect class="node" x="302" y="114.99" width="278" height="68" rx="14"/><circle class="well" cx="333" cy="148.99" r="20"/><use xlink:href="#i-db" transform="translate(319.8,135.79) scale(.55)"/><text x="462" y="154.99" class="main">MemoryAgent.respond</text></g>
+    <g class="green"><rect class="node" x="188.5" y="229.99" width="247" height="68" rx="14"/><circle class="well" cx="219.5" cy="263.99" r="20"/><use xlink:href="#i-pen" transform="translate(206.3,250.79) scale(.55)"/><text x="333" y="269.99" class="main">Write path: observe</text></g>
+    <g class="green"><rect class="node" x="0" y="443.99" width="268" height="76" rx="14"/><circle class="well" cx="31" cy="481.99" r="20"/><use xlink:href="#i-db" transform="translate(17.8,468.79) scale(.55)"/><text x="155" y="476.49" class="main">Episode store + BM25</text><text x="155" y="499.49" class="main">index</text></g>
+    <g class="violet"><rect class="node" x="188" y="344.99" width="248" height="76" rx="14"/><circle class="well" cx="219" cy="382.99" r="20"/><use xlink:href="#i-chip" transform="translate(205.8,369.79) scale(.55)"/><text x="333" y="377.49" class="main">Fact extractor</text><text x="333" y="400.49" class="sub">regex, LLM stand-in</text></g>
+    <g class="blue"><rect class="node" x="163" y="542.99" width="298" height="122" rx="14"/><circle class="well" cx="194" cy="603.99" r="20"/><use xlink:href="#i-graph" transform="translate(180.8,590.79) scale(.55)"/><text x="333" y="575.49" class="main">Temporal knowledge</text><text x="333" y="598.49" class="main">graph</text><text x="333" y="621.49" class="sub">valid_from / invalid_at,</text><text x="333" y="644.49" class="sub">supersession not deletion</text></g>
+    <g class="blue"><rect class="node" x="488.5" y="569.99" width="165" height="68" rx="14"/><circle class="well" cx="519.5" cy="603.99" r="20"/><use xlink:href="#i-doc" transform="translate(506.3,590.79) scale(.55)"/><text x="592" y="609.99" class="main">Read path</text></g>
+    <g class="green"><rect class="node" x="441" y="723.49" width="260" height="76" rx="14"/><circle class="well" cx="472" cy="761.49" r="20"/><use xlink:href="#i-db" transform="translate(458.8,748.29) scale(.55)"/><text x="592" y="755.99" class="main">Question matchers</text><text x="592" y="778.99" class="sub">current fact + history</text></g>
+    <g class="blue"><rect class="node" x="152" y="711.99" width="262" height="99" rx="14"/><circle class="well" cx="183" cy="761.49" r="20"/><use xlink:href="#i-search" transform="translate(169.8,748.29) scale(.55)"/><text x="304" y="744.49" class="main">Hybrid retrieval</text><text x="304" y="767.49" class="sub">BM25 hits + one-hop</text><text x="304" y="790.49" class="sub">graph expansion</text></g>
+    <g class="ink"><rect class="node" x="353" y="857.99" width="146" height="68" rx="14"/><circle class="well" cx="384" cy="891.99" r="20"/><use xlink:href="#i-check" transform="translate(370.8,878.79) scale(.55)"/><text x="447" y="897.99" class="main">Answer</text></g>
+    <g class="gray"><rect class="pill" x="316" y="466.99" width="70" height="30" rx="10"/><text x="351" y="487.59" class="badge">triples</text></g>
+  </g>
+</svg>
